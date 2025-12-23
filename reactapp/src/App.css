@@ -1,0 +1,30 @@
+/* App.css – School Library Management System */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+input,
+select {
+  padding: 6px;
+  margin: 5px;
+  display: block;
+}
+
+/* Keep layout simple for test compatibility */
