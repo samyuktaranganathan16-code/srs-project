@@ -1,10 +1,10 @@
 import React,{useState,useEffect} from 'react';
 import {useParams,useNavigate} from 'react-router-dom';
-import {usebooks} from '../context/BookContext';
+import {useBooks} from '../context/BookContext';
 
 const UpdateAvailability=()=>{
   const {id}=useParams();
-  const {books,updateavailability}=usebooks();
+  const {books,updateavailability}=useBooks();
   const nav=useNavigate();
 
   const book=books.find(b=>String(b.id)===id);

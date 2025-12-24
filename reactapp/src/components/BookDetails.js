@@ -1,10 +1,10 @@
 import React from 'react';
 import {useParams,Link} from 'react-router-dom';
-import {usebooks} from '../context/BookContext';
+import {useBooks} from '../context/BookContext';
 
 const BookDetails=()=>{
   const {id}=useParams();
-  const {books}=usebooks();
+  const {books}=useBooks();
   const book=books.find(b=>String(b.id)===id);
 
   if(!book) return null;

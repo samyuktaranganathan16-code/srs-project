@@ -26,4 +26,4 @@ export const BookProvider=({children})=>{
   );
 };
 
-export const usebooks=()=>useContext(BookContext);
+export const useBooks=()=>useContext(BookContext);

@@ -1,11 +1,11 @@
 import React,{useState} from 'react';
-import {usebooks} from '../context/BookContext';
+import {useBooks} from '../context/BookContext';
 import {useNavigate} from 'react-router-dom';
 
 const AddBook=()=>{
 const [title,settitle]=useState('');
 const [author,setauthor]=useState('');
-const {addbook}=usebooks();
+const {addbook}=useBooks();
 const nav=useNavigate();
 
 const submit=()=>{
