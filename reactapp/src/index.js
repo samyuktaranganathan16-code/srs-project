@@ -1,15 +1,13 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
 import App from './App';
-import { BookProvider } from './context/BookContext';
+import { LibraryProvider } from './context/LibraryContext';
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-
 root.render(
-  <BookProvider>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </BookProvider>
+  <LibraryProvider>
+    <App />
+  </LibraryProvider>
 );
+
